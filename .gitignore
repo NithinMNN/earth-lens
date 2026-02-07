@@ -1,0 +1,60 @@
+# ========================
+# EarthLens .gitignore
+# ========================
+
+# --- Project Internal ---
+info.md
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# --- Virtual Environments ---
+venv/
+.venv/
+myenv/
+env/
+
+# --- Data (too large for Git) ---
+data/raw/
+data/processed/
+
+# --- Model Weights ---
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pkl
+*.joblib
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Experiment Tracking ---
+experiments/
+wandb/
+mlruns/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Logs ---
+*.log
+
+# --- Docker (optional later) ---
+*.tar
